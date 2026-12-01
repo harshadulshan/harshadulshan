@@ -335,30 +335,30 @@
 <g class="in" style="animation-delay:1.2s"><text x="476" y="284" class="lbl">CORE OUTPUT</text><rect x="476" y="292" width="186" height="6" rx="3" fill="#1F2937"/><rect x="476" y="292" width="0" height="6" rx="3" fill="url(#prog)" filter="url(#glow)"><animate attributeName="width" from="0" to="18.6" begin="1.4s" dur="1.4s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
 <text x="476" y="318" class="sub" style="fill:#94A3B8">10% OF RECORD</text></g>
 <g class="in" style="animation-delay:1.3s"><text x="682" y="284" class="lbl">ENERGY · 12 MO</text>
-<rect x="682" y="324" width="13" height="0" rx="2" fill="url(#bar)" opacity="0.35"><animate attributeName="height" from="0" to="2.0" begin="1.50s" dur=".7s" fill="freeze"/><animate attributeName="y" from="324" to="322.0" begin="1.50s" dur=".7s" fill="freeze"/></rect>
-<text x="688.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">D</text>
+<rect x="682" y="324" width="13" height="0" rx="2" fill="url(#bar)" opacity="0.95"><animate attributeName="height" from="0" to="2.0" begin="1.50s" dur=".7s" fill="freeze"/><animate attributeName="y" from="324" to="322.0" begin="1.50s" dur=".7s" fill="freeze"/></rect>
+<text x="688.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">J</text>
 <rect x="698" y="324" width="13" height="0" rx="2" fill="url(#bar)" opacity="0.95"><animate attributeName="height" from="0" to="2.0" begin="1.56s" dur=".7s" fill="freeze"/><animate attributeName="y" from="324" to="322.0" begin="1.56s" dur=".7s" fill="freeze"/></rect>
-<text x="704.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">J</text>
-<rect x="714" y="324" width="13" height="0" rx="2" fill="url(#bar)" opacity="0.95"><animate attributeName="height" from="0" to="2.0" begin="1.62s" dur=".7s" fill="freeze"/><animate attributeName="y" from="324" to="322.0" begin="1.62s" dur=".7s" fill="freeze"/></rect>
-<text x="720.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">F</text>
-<rect x="730" y="324" width="13" height="0" rx="2" fill="url(#bar)" opacity="0.95"><animate attributeName="height" from="0" to="30.0" begin="1.68s" dur=".7s" fill="freeze"/><animate attributeName="y" from="324" to="294.0" begin="1.68s" dur=".7s" fill="freeze"/></rect>
-<text x="736.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">M</text>
-<rect x="746" y="324" width="13" height="0" rx="2" fill="url(#bar)" opacity="0.95"><animate attributeName="height" from="0" to="19.1" begin="1.74s" dur=".7s" fill="freeze"/><animate attributeName="y" from="324" to="304.9" begin="1.74s" dur=".7s" fill="freeze"/></rect>
-<text x="752.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">A</text>
+<text x="704.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">F</text>
+<rect x="714" y="324" width="13" height="0" rx="2" fill="url(#bar)" opacity="0.95"><animate attributeName="height" from="0" to="30.0" begin="1.62s" dur=".7s" fill="freeze"/><animate attributeName="y" from="324" to="294.0" begin="1.62s" dur=".7s" fill="freeze"/></rect>
+<text x="720.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">M</text>
+<rect x="730" y="324" width="13" height="0" rx="2" fill="url(#bar)" opacity="0.95"><animate attributeName="height" from="0" to="19.1" begin="1.68s" dur=".7s" fill="freeze"/><animate attributeName="y" from="324" to="304.9" begin="1.68s" dur=".7s" fill="freeze"/></rect>
+<text x="736.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">A</text>
+<rect x="746" y="324" width="13" height="0" rx="2" fill="url(#bar)" opacity="0.35"><animate attributeName="height" from="0" to="2.0" begin="1.74s" dur=".7s" fill="freeze"/><animate attributeName="y" from="324" to="322.0" begin="1.74s" dur=".7s" fill="freeze"/></rect>
+<text x="752.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">M</text>
 <rect x="762" y="324" width="13" height="0" rx="2" fill="url(#bar)" opacity="0.35"><animate attributeName="height" from="0" to="2.0" begin="1.80s" dur=".7s" fill="freeze"/><animate attributeName="y" from="324" to="322.0" begin="1.80s" dur=".7s" fill="freeze"/></rect>
-<text x="768.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">M</text>
+<text x="768.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">J</text>
 <rect x="778" y="324" width="13" height="0" rx="2" fill="url(#bar)" opacity="0.35"><animate attributeName="height" from="0" to="2.0" begin="1.86s" dur=".7s" fill="freeze"/><animate attributeName="y" from="324" to="322.0" begin="1.86s" dur=".7s" fill="freeze"/></rect>
 <text x="784.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">J</text>
 <rect x="794" y="324" width="13" height="0" rx="2" fill="url(#bar)" opacity="0.35"><animate attributeName="height" from="0" to="2.0" begin="1.92s" dur=".7s" fill="freeze"/><animate attributeName="y" from="324" to="322.0" begin="1.92s" dur=".7s" fill="freeze"/></rect>
-<text x="800.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">J</text>
-<rect x="810" y="324" width="13" height="0" rx="2" fill="url(#bar)" opacity="0.35"><animate attributeName="height" from="0" to="2.0" begin="1.98s" dur=".7s" fill="freeze"/><animate attributeName="y" from="324" to="322.0" begin="1.98s" dur=".7s" fill="freeze"/></rect>
-<text x="816.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">A</text>
-<rect x="826" y="324" width="13" height="0" rx="2" fill="url(#bar)" opacity="0.95"><animate attributeName="height" from="0" to="6.1" begin="2.04s" dur=".7s" fill="freeze"/><animate attributeName="y" from="324" to="317.9" begin="2.04s" dur=".7s" fill="freeze"/></rect>
-<text x="832.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">S</text>
-<rect x="842" y="324" width="13" height="0" rx="2" fill="url(#bar)" opacity="0.95"><animate attributeName="height" from="0" to="12.6" begin="2.10s" dur=".7s" fill="freeze"/><animate attributeName="y" from="324" to="311.4" begin="2.10s" dur=".7s" fill="freeze"/></rect>
-<text x="848.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">O</text>
-<rect x="858" y="324" width="13" height="0" rx="2" fill="url(#bar)" opacity="0.95"><animate attributeName="height" from="0" to="24.5" begin="2.16s" dur=".7s" fill="freeze"/><animate attributeName="y" from="324" to="299.5" begin="2.16s" dur=".7s" fill="freeze"/></rect>
-<text x="864.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">N</text>
+<text x="800.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">A</text>
+<rect x="810" y="324" width="13" height="0" rx="2" fill="url(#bar)" opacity="0.95"><animate attributeName="height" from="0" to="6.1" begin="1.98s" dur=".7s" fill="freeze"/><animate attributeName="y" from="324" to="317.9" begin="1.98s" dur=".7s" fill="freeze"/></rect>
+<text x="816.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">S</text>
+<rect x="826" y="324" width="13" height="0" rx="2" fill="url(#bar)" opacity="0.95"><animate attributeName="height" from="0" to="12.6" begin="2.04s" dur=".7s" fill="freeze"/><animate attributeName="y" from="324" to="311.4" begin="2.04s" dur=".7s" fill="freeze"/></rect>
+<text x="832.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">O</text>
+<rect x="842" y="324" width="13" height="0" rx="2" fill="url(#bar)" opacity="0.95"><animate attributeName="height" from="0" to="24.5" begin="2.10s" dur=".7s" fill="freeze"/><animate attributeName="y" from="324" to="299.5" begin="2.10s" dur=".7s" fill="freeze"/></rect>
+<text x="848.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">N</text>
+<rect x="858" y="324" width="13" height="0" rx="2" fill="url(#bar)" opacity="0.35"><animate attributeName="height" from="0" to="2.0" begin="2.16s" dur=".7s" fill="freeze"/><animate attributeName="y" from="324" to="322.0" begin="2.16s" dur=".7s" fill="freeze"/></rect>
+<text x="864.5" y="336" text-anchor="middle" style="font:600 8px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#64748B">D</text>
 </g>
 <rect class="scan" x="0" y="0" width="900" height="2" fill="#00D9FF" opacity=".06"/>
 </g>
